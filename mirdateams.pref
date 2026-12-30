@@ -1,0 +1,7 @@
+Package: *
+Pin: release o=MirdaTeams
+Pin-Priority: -1
+
+Package: mirdateams
+Pin: release o=MirdaTeams
+Pin-Priority: 500
