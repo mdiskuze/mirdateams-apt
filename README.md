@@ -1,6 +1,6 @@
 # MirdaTeams
 
-Microsoft Teams as an application for Linux. This is the signed apt repository with its packages. MirdaTeams is a personal build based on [teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux) (GPL-3.0-or-later). It is not made, approved or supported by Microsoft or by the authors of teams-for-linux.
+Microsoft Teams as an application for Linux. This is the signed apt repository with its packages. It is an unofficial client, not made, approved or supported by Microsoft.
 
 ## Installation
 
@@ -13,7 +13,7 @@ The package adds this repository and its key to the system, limited to the packa
 
 Fingerprint of the signing key: `0735 DEC3 5D60 A927 3199 300C 787A 71C3 3D1F B596`
 
-It can be installed beside teams-for-linux. To remove it: `sudo apt remove mirdateams`.
+It can be installed beside other Teams clients. To remove it: `sudo apt remove mirdateams`.
 
 ## What it adds
 
@@ -32,3 +32,7 @@ The sign-in and settings are in `~/.config/mirdateams/`, the history of notifica
 Use [Issues](https://github.com/mdiskuze/mirdateams-apt/issues) or "Report a problem" in the application. Issues are public: do not put messages, names, addresses or the log there. Report a security flaw privately with [Report a vulnerability](https://github.com/mdiskuze/mirdateams-apt/security/advisories/new).
 
 It comes without any warranty.
+
+## Licence
+
+Contains modified code of the project [teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux) (Ismael Martinez), GPL-3.0-or-later.
