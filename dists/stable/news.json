@@ -1,0 +1,358 @@
+[
+ {
+  "version": "2.38.0",
+  "date": "30. 12. 2026 16:20",
+  "cs": {
+   "fixed": [
+    "Heslo s diakritikou z příkazu se neporuší",
+    "Po odmítnutích se příkaz pro heslo nespustí bez kliknutí",
+    "Poškozený seznam novinek už nezastaví nabídku aktualizace"
+   ]
+  },
+  "en": {
+   "fixed": [
+    "A password with accented letters from the command stays whole",
+    "After refusals the command for the password does not run without a click",
+    "A damaged list of news no longer stops the offer of an update"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "30. 12. 2026 15:15",
+  "cs": {
+   "better": [
+    "Co je nového i přehled změn v O aplikaci ukazují posledních šest verzí"
+   ]
+  },
+  "en": {
+   "better": [
+    "What is new and the changes in About show the six newest versions"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "30. 12. 2026 14:58",
+  "cs": {
+   "new": [
+    "Nabídka aktualizace řekne, co nová verze přináší"
+   ],
+   "fixed": [
+    "Příkaz pro heslo se spustí jednou za přihlášení, znovu až po kliknutí do prázdného pole"
+   ]
+  },
+  "en": {
+   "new": [
+    "The offer of an update says what the new version brings"
+   ],
+   "fixed": [
+    "The command for the password runs once per sign-in, again only after a click into the empty field"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "30. 12. 2026 12:00",
+  "cs": {
+   "new": [
+    "Snímek toho, co někdo prezentuje, s údaji o schůzce v souboru",
+    "Ikona v liště zná stav Mimo kancelář",
+    "Nabídka u ikony v liště okno zobrazí, když je schované",
+    "Příkaz pro heslo se při přihlášení dozví, která stránka se ptá, a může se vás nejdřív zeptat",
+    "Při sbaleném postranním sloupci se tlačítka přesunou do titulku okna",
+    "Prezentační okno se záložkami, které se sdílí místo celé obrazovky, záložkou může být i okno nebo obrazovka",
+    "Ukazovátko, kreslení, vyznačení, zvětšení, kurzor, opona, náhled a pohled druhé strany",
+    "HTML prezentace s poznámkami, které ostatní nevidí",
+    "Okno Co je nového se po nové verzi ukáže samo a je i v nabídce"
+   ],
+   "fixed": [
+    "Nahlásit problém spustí zvolený poštovní program a text dá i do schránky"
+   ]
+  },
+  "en": {
+   "new": [
+    "A picture of what somebody presents, with the meeting in the file",
+    "The icon in the panel knows the state Out of office",
+    "The menu at the icon in the panel shows the window when it is hidden",
+    "The command for the password learns which page asks at sign-in and may ask you first",
+    "While the side column is folded the buttons move into the title bar",
+    "A presenting window with tabs, shared instead of the whole screen, a tab may be a window or a screen too",
+    "A pointer, drawing, highlighting, magnifying, the cursor, a curtain, a preview and the view of the other side",
+    "HTML presentations with notes the others do not see",
+    "A What is new window opens by itself after a new version and is in the menu too"
+   ],
+   "fixed": [
+    "Report a problem starts the chosen mail program and puts the text into the clipboard too"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "30. 12. 2026 09:44",
+  "cs": {
+   "new": [
+    "Nad tlačítkem nabídky jsou ikony, také jen nepřečtené"
+   ],
+   "better": [
+    "Nová verze se hledá po startu, po uspání, po návratu sítě a do okna",
+    "Aktualizace ukazuje průběh a na konci nabídne restart",
+    "Nahlásit problém se zeptá, kde mail připravit"
+   ]
+  },
+  "en": {
+   "new": [
+    "Icons above the menu button, unread only among them"
+   ],
+   "better": [
+    "A newer version is looked for at the start, after a sleep, with the network back and on a return to the window",
+    "An update shows its progress and offers a restart at its end",
+    "Report a problem asks where to prepare the mail"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "30. 12. 2026 09:30",
+  "cs": {
+   "new": [
+    "Balíček firmy může přidat adresu pro hlášení, motiv, odkazy a skilly"
+   ]
+  },
+  "en": {
+   "new": [
+    "A package of a company can add the address for reports, a theme, links and skills"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 23:08",
+  "cs": {
+   "fixed": [
+    "Log se zapisuje i v čisté instalaci"
+   ]
+  },
+  "en": {
+   "fixed": [
+    "The log is written in a clean installation too"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 22:56",
+  "cs": {
+   "new": [
+    "Tlačítka bubliny se dají přejmenovat, ztišení nastavit nebo schovat"
+   ]
+  },
+  "en": {
+   "new": [
+    "The buttons of a banner can be renamed, quiet set or hidden"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 22:51",
+  "cs": {
+   "new": [
+    "Ticho během schůzky a hovoru"
+   ]
+  },
+  "en": {
+   "new": [
+    "Quiet during a meeting or a call"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 22:45",
+  "cs": {
+   "new": [
+    "Klávesové zkratky jsou v nastavení a dají se změnit"
+   ]
+  },
+  "en": {
+   "new": [
+    "Keyboard shortcuts are in the settings and can be changed"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 22:44",
+  "cs": {
+   "new": [
+    "Nápověda (F1) a prohlídka v okně nastavení"
+   ]
+  },
+  "en": {
+   "new": [
+    "Help (F1) and a tour in the settings window"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 22:20",
+  "cs": {
+   "new": [
+    "Nahlásit problém na stránce O aplikaci"
+   ],
+   "better": [
+    "Okno je ve výchozím nastavení bez systémového titulku",
+    "Připojení ke Claude Code si samo zapne, co potřebuje"
+   ],
+   "fixed": [
+    "Bublina je ve světlém vzhledu světlá"
+   ]
+  },
+  "en": {
+   "new": [
+    "Report a problem on the About page"
+   ],
+   "better": [
+    "The window has no system title bar unless chosen otherwise",
+    "The connection to Claude Code turns on what it needs"
+   ],
+   "fixed": [
+    "A banner is light in the light appearance"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 20:20",
+  "cs": {
+   "better": [
+    "Konverzace v Teams přes celou šířku okna"
+   ]
+  },
+  "en": {
+   "better": [
+    "The conversation of Teams over the whole width of the window"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 20:10",
+  "cs": {
+   "new": [
+    "Historie notifikací v okně Teams, klik otevře chat"
+   ]
+  },
+  "en": {
+   "new": [
+    "Notification history inside the window of Teams, a click opens the chat"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 19:16",
+  "cs": {
+   "new": [
+    "Velikost písma v Teams a tlačítko do nastavení samotných Teams",
+    "Kontrola pravopisu: výběr jazyků v nastavení",
+    "AI odpovídá ve vlastním okně, Claude čeká předem připravený",
+    "Ovládání AI: napíšete, co změnit, a provede se po potvrzení",
+    "Motivy jako v MirdaMailu a editor vlastních barev",
+    "Claude Code: stav, otevření chatu a schůzky, zpráva připravená k odeslání, skill se instaluje s aplikací"
+   ],
+   "better": [
+    "Nové nastavení: stránky s obrázky, skupiny v kartách, přepínače a hledání",
+    "Verze, aktualizace a log jsou na stránce O aplikaci",
+    "Dialog Připojit ke schůzce v novém vzhledu, česky i anglicky, ukáže se napoprvé",
+    "Vlastní bubliny nepotřebují MirdaMail a umí průhledné pozadí",
+    "Nabídka pod pravým tlačítkem v novém vzhledu a česky",
+    "Okno AI jako v MirdaMailu: potvrzení, model, doplňující dotazy, vlastní akce a styly",
+    "AI je v panelu přímo v okně Teams, nad tlačítkem nabídky"
+   ],
+   "fixed": [
+    "Podnabídka se otevírá u své položky"
+   ]
+  },
+  "en": {
+   "new": [
+    "Text size of Teams and a button to the settings of Teams itself",
+    "Spell checking: choice of languages in the settings",
+    "AI answers in a window of its own, Claude waits started ahead",
+    "AI control: say what to change, it happens after a yes",
+    "The themes of MirdaMail and an editor of own colours",
+    "Claude Code: status, opening a chat or a meeting, a message ready to send, the skill comes with the application"
+   ],
+   "better": [
+    "New settings: pages with pictures, groups in cards, switches and search",
+    "Version, updates and log are on the About page",
+    "The join meeting dialog in the new look, Czech and English, shown at the first opening",
+    "Own banners need no MirdaMail and can have a see-through background",
+    "The menu of the right button in the new look and in both languages",
+    "The AI window of MirdaMail: confirmation, model, further questions, own actions and styles",
+    "AI is a panel inside the window of Teams, above the menu button"
+   ],
+   "fixed": [
+    "A submenu opens beside its item"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 19:00",
+  "cs": {
+   "better": [
+    "Z menu zmizelo ovládání hovoru, to má Teams uvnitř",
+    "Stav, nepřečtené a spojení už nejsou v menu v liště"
+   ],
+   "fixed": [
+    "Po nasazení s restartem už neřekne, že se má spustit znovu"
+   ]
+  },
+  "en": {
+   "better": [
+    "No call controls in the menu, Teams has its own",
+    "Status, unread and connection are no longer in the tray menu"
+   ],
+   "fixed": [
+    "No request to restart after a deployment which restarts"
+   ]
+  }
+ },
+ {
+  "version": "2.37.0",
+  "date": "29. 12. 2026 18:49",
+  "cs": {
+   "new": [
+    "Vlastní aplikace MirdaTeams, instaluje se a běží vedle jiných klientů",
+    "Nastavení v jednom okně, změny se projeví hned",
+    "Vzhled podle MirdaMailu: světlé i tmavé téma, volba písma, čeština a angličtina",
+    "Okno bez titulku, tlačítka okna jsou v horní liště Teams",
+    "Menu v obvyklém pořadí, stejné v okně, pod tlačítkem i v liště",
+    "Výběr zvuku notifikací a tlačítko na vyzkoušení",
+    "Vlastní bubliny notifikací, tiché hodiny, respektování režimu Nerušit, historie",
+    "Ikona v liště s rámem v barvě stavu, v menu stav, nepřečtené a spojení",
+    "AI na vybraném textu, přístup Claude k historii jen po povolení",
+    "Poslání textu mailem, připomínky, ovládání hovoru, pravidla pro odkazy",
+    "Bezpečnost: zámek navigace zapnutý, nálepky z místních adres odmítnuty"
+   ]
+  },
+  "en": {
+   "new": [
+    "An application of its own, installs and runs beside other clients",
+    "All settings in one window, changes apply at once",
+    "The look of MirdaMail: light and dark, choice of font, Czech and English",
+    "No title bar, the window buttons sit in the top bar of Teams",
+    "A menu in the usual order, the same in the window, under the button and in the tray",
+    "Choice of the notification sound and a button to try it",
+    "Own notification banners, quiet hours, Do Not Disturb respected, history",
+    "Tray icon framed in the colour of the status, its menu shows status, unread and connection",
+    "AI on selected text, Claude reads the history only when allowed",
+    "Text sent by mail, reminders, call controls, rules for links",
+    "Security: navigation lock on, stickers from local addresses refused"
+   ]
+  }
+ }
+]

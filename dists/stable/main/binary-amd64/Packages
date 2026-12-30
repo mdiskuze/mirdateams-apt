@@ -40,3 +40,24 @@ Description: MirdaTeams
 License: GPL-3.0-or-later
 Vendor: mdiskuze <mdiskuze@gmail.com>
 
+Package: mirdateams
+Architecture: amd64
+Version: 2.38.0~mira.202612301622
+Priority: optional
+Section: net
+Maintainer: mdiskuze <mdiskuze@gmail.com>
+Installed-Size: 291868
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, zenity, libnotify-bin, libsecret-tools, python3-cryptography, libgtk-3-bin
+Recommends: libappindicator3-1, fido2-tools
+Filename: pool/mirdateams_2.38.0-mira.202612301622_amd64.deb
+Size: 103644528
+MD5sum: db643ac514239fb7611fde64f7de59d0
+SHA1: bab93da2da9581659607aca53d936f2e93301988
+SHA256: 7923c71909be215a333e09e1a7d6a23aadbcf9a8eda922a9a47aefebd766935b
+SHA512: 21eaa503ea9dda370d2643ee7bf98d4680739ac56dd0c5a39914497c97125f93a2ea02edd0c75ef11d895de3f78e6283ed1dc59e62a531889cf419a9c180e7be
+Homepage: https://github.com/mdiskuze/mirdateams-apt
+Description: MirdaTeams
+  Microsoft Teams as an application for Linux, an unofficial client.
+License: GPL-3.0-or-later
+Vendor: mdiskuze <mdiskuze@gmail.com>
+
