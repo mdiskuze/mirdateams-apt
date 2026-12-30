@@ -1,26 +1,5 @@
 Package: mirdateams
 Architecture: amd64
-Version: 2.37.0~mira.202612300935
-Priority: optional
-Section: net
-Maintainer: mdiskuze <mdiskuze@gmail.com>
-Installed-Size: 293546
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, zenity, libnotify-bin, libsecret-tools, python3-cryptography
-Recommends: libappindicator3-1, fido2-tools
-Filename: pool/mirdateams_2.37.0-mira.202612300935_amd64.deb
-Size: 103980844
-MD5sum: 06ac84c19c3cc2b18d8fde734e4473db
-SHA1: 4b3003310a2606df81ad611f47a93ddf762ec918
-SHA256: 303e84a225ad35e7cd88974191f61f3f900e791bb4e19d89210a5824a105f445
-SHA512: 41b8bc330fb4d29e5fa4affc9f3f32deaabafc5c7b3d76c6a72496a59f348b7f881a79b041f8dd2d769d96552aa6d6dec1af2e4e85feca1a3691517944dc373d
-Homepage: https://github.com/mdiskuze/mirdateams-apt
-Description: MirdaTeams
-  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.
-License: GPL-3.0-or-later
-Vendor: mdiskuze <mdiskuze@gmail.com>
-
-Package: mirdateams
-Architecture: amd64
 Version: 2.37.0~mira.202612301213
 Priority: optional
 Section: net
@@ -55,6 +34,27 @@ MD5sum: db643ac514239fb7611fde64f7de59d0
 SHA1: bab93da2da9581659607aca53d936f2e93301988
 SHA256: 7923c71909be215a333e09e1a7d6a23aadbcf9a8eda922a9a47aefebd766935b
 SHA512: 21eaa503ea9dda370d2643ee7bf98d4680739ac56dd0c5a39914497c97125f93a2ea02edd0c75ef11d895de3f78e6283ed1dc59e62a531889cf419a9c180e7be
+Homepage: https://github.com/mdiskuze/mirdateams-apt
+Description: MirdaTeams
+  Microsoft Teams as an application for Linux, an unofficial client.
+License: GPL-3.0-or-later
+Vendor: mdiskuze <mdiskuze@gmail.com>
+
+Package: mirdateams
+Architecture: amd64
+Version: 2.38.0~mira.202612301856
+Priority: optional
+Section: net
+Maintainer: mdiskuze <mdiskuze@gmail.com>
+Installed-Size: 291887
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, zenity, libnotify-bin, libsecret-tools, python3-cryptography, libgtk-3-bin
+Recommends: libappindicator3-1, fido2-tools
+Filename: pool/mirdateams_2.38.0-mira.202612301856_amd64.deb
+Size: 91821160
+MD5sum: 165ca6854c2ffc1fcc990f40d970d258
+SHA1: 510e272d92377eeee19484aa639871a1837f48df
+SHA256: c72ff2e7298846e361b40d0312af1de55eefb0b19545f09eeda09b02cdd96e57
+SHA512: 7648ade57cc65fbdbc70c651de8b800024554e5a91a6968142d38a4db0049984f2add6c488c8e8867a08168b9440ffe3845ba16cbdae330e4fbe2067dc268a17
 Homepage: https://github.com/mdiskuze/mirdateams-apt
 Description: MirdaTeams
   Microsoft Teams as an application for Linux, an unofficial client.

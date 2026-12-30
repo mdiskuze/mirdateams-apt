@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 30 Dec 2026 16:00:19 +0000
+Date: Wed, 30 Dec 2026 18:05:08 +0000
 Label: MirdaTeams
 Origin: MirdaTeams
 Suite: stable
-Valid-Until: Mon, 28 Jun 2027 16:00:19 +0000
+Valid-Until: Mon, 28 Jun 2027 18:05:08 +0000
 MD5Sum:
- a82c9e38b569c97266a0503b3513e292             3296 main/binary-amd64/Packages
- 00bd19df5c319f2aeec8857008556685             1162 main/binary-amd64/Packages.gz
- 3bddfa01dffd9dbaac641bbed3fe7950            11200 news.json
+ 6e2eb2ce453980d784faca8f87cc837c             3239 main/binary-amd64/Packages
+ f7da0eb0afa78b81af4ae5bf5751977c             1092 main/binary-amd64/Packages.gz
+ 4811e3c746159bfb03aa23c648e35364            11521 news.json
 SHA1:
- e83e15051772d15dbb9ee015a26443641e6b2da5             3296 main/binary-amd64/Packages
- a86f500d638cb0855e43dfb5ee51c6e16b7871d6             1162 main/binary-amd64/Packages.gz
- 0e7135c68bec998c0ae519ac2967cacdf86b1fd1            11200 news.json
+ 0aab14c1f5677548ba8e28b4835e273dc3cc5c6e             3239 main/binary-amd64/Packages
+ 9edfadc3380edd23356eaf9d0fb036055d61c482             1092 main/binary-amd64/Packages.gz
+ f1fff92fa1e4fbf8a887bab7d47c4d121d1f6b50            11521 news.json
 SHA256:
- 980a5d2b99ac3069185cfc60100f035eb6fdd1dcbb7a8c2e6d147118f3adf349             3296 main/binary-amd64/Packages
- 398407fc0ad4edfbe49cd4c80bfebb13fac2f98d36b0b2254f081607d01c10b1             1162 main/binary-amd64/Packages.gz
- 70e2f80d33a800926e0a57db24e644f3ef39e29eff7867151b79962a720fc624            11200 news.json
+ e9bf6076c79379ecc657ed2efa1d6ed24038f4226950c1b67f461bb280a74813             3239 main/binary-amd64/Packages
+ 64580fb83ce38a7b38c400b2a7d05ab0071683aa0c142b2d9d7edeceae0a76e6             1092 main/binary-amd64/Packages.gz
+ e60ee97228bc35465713b04602067879ba865f313cfd75b2de716567394ea035            11521 news.json
 SHA512:
- 67b18936c28f6c3c6cf2cc9b7f711d4d31f657921660807e289e29858b949149624c3d75f3d055489824bf7050faafd260ea6ba3faa7feb223ae58003a735c57             3296 main/binary-amd64/Packages
- 8812f5ddfe8bc919b3d56dade14ae15cf7438018cff08b00fc31671d2dba64e26d52d4d12a02130fb696117118ab49c8b32208a0a37cd7a8d8e9283b896fc8ef             1162 main/binary-amd64/Packages.gz
- 37c6a8e5f2889a39c248027bea41810ac809c159220ca3a7c424ca65f0a9c6c9a688eb89fc369c779558c8ec9f2914846d3c8beb09cf9b5a5296f15ed2f8fb9c            11200 news.json
+ ef55597ad3f79e900f9009184ce4126a2fcf1ea64a988c7be1962a4cac25fc05caec77d8405a486bba3b392616915383320c70ac281faaa9d369a6a3bc25c751             3239 main/binary-amd64/Packages
+ f0380141f625171abb1f25920ae0a37ab65f124198d512ca761ea490f49216fa66dfb8c570567360ec7d57dac3ba7a5846ce047f2dadc9eb449b644973aa5e1f             1092 main/binary-amd64/Packages.gz
+ d1371113dbdd2cb0a8bd00f00dfbc2e75e49a4d2e406d5385ea13ae5454fc24dc193594aec11d0bfe9d571525115c28e2f14b6edc3f0b083f2711e2d60b74073            11521 news.json
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQHNd7DXWCpJzGZMAx4enHDPR+1lgUCazUqlwAKCRB4enHDPR+1
-lqoYAP9hcPtp/GTlF0kC/hQgF0+En2phBIYFWAnQuMPEDM1DYAD8CCfVDCtu7bHG
-b8yk1F+Fg+uM0ik/7v0UCtkP6mL+Uw0=
-=sJzE
+iHUEARYKAB0WIQQHNd7DXWCpJzGZMAx4enHDPR+1lgUCazVH1wAKCRB4enHDPR+1
+lg1fAQDV1P5KXcyJUeN559S4+2kDI2YkLZpy3ueUp8fvCz3vygD+PUjhjyq57rdP
+kraMi7KIVzsRU8WzE1Wo3eNqcVH8Gws=
+=clni
 -----END PGP SIGNATURE-----

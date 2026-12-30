@@ -1,6 +1,20 @@
 [
  {
   "version": "2.38.0",
+  "date": "30. 12. 2026 17:18",
+  "cs": {
+   "new": [
+    "Zpráva připravená přes Claude se do chatu vloží formátovaná a dá se nahradit novou"
+   ]
+  },
+  "en": {
+   "new": [
+    "A message prepared by Claude arrives in the chat formatted and can be replaced by a new one"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "30. 12. 2026 16:20",
   "cs": {
    "fixed": [
