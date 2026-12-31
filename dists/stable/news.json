@@ -1,6 +1,34 @@
 [
  {
   "version": "2.38.0",
+  "date": "31. 12. 2026 11:22",
+  "cs": {
+   "new": [
+    "Okno Zvuk (tlačítko se sluchátky): ukáže, co je se sluchátky a mikrofonem špatně, a opraví to tlačítkem",
+    "Výběr mikrofonu a sluchátek i během hovoru, zkouška mikrofonu a zkušební tón",
+    "Upozornění, když se sluchátka během hovoru odpojí",
+    "Okno se otevře tam a tak velké, jak bylo naposledy, i na správném monitoru (na Ubuntu po příštím přihlášení), vypíná se v Nastavení"
+   ],
+   "fixed": [
+    "Teams se dozví o nově připojených a odpojených sluchátkách bez restartu aplikace",
+    "Ctrl a kolečko nebo gesto na touchpadu mění velikost po jednom kroku, Ctrl a + už okno nezmenší"
+   ]
+  },
+  "en": {
+   "new": [
+    "The Sound window (the headset button): shows what is wrong with headset and microphone and repairs it by a button",
+    "Microphone and headset picked also during a call, a microphone check and a test sound",
+    "A notification when the headset of a call disconnects",
+    "The window opens where and how large it was, on the right monitor too (on Ubuntu after the next login), switched off in the settings"
+   ],
+   "fixed": [
+    "Teams learns about connected and disconnected headsets without a restart of the application",
+    "Ctrl with the wheel or a pinch changes the size one step at a time, Ctrl and + never makes the window smaller"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "31. 12. 2026 10:19",
   "cs": {
    "new": [
