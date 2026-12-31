@@ -1,6 +1,34 @@
 [
  {
   "version": "2.38.0",
+  "date": "31. 12. 2026 10:19",
+  "cs": {
+   "new": [
+    "Zvlášť velikost písma v seznamu chatů a v chatu, rozložení zůstane",
+    "Seznam chatů jde nastavit širší, než Teams dovolí táhnout",
+    "Plovoucí tlačítko vrátí chat na poslední zprávu"
+   ],
+   "fixed": [
+    "Ctrl a + a Ctrl a - mění velikost po znatelných krocích",
+    "Velikost zobrazení v nastavení zvětší celé okno Teams, ne jen část písem",
+    "Řádky seznamu rostou s písmem a široký chat má po stranách místo"
+   ]
+  },
+  "en": {
+   "new": [
+    "The size of the letters of the chat list and of the chat on their own, the layout stays",
+    "The chat list can be set wider than Teams lets it be dragged",
+    "A floating button brings a chat back to its newest message"
+   ],
+   "fixed": [
+    "Ctrl and + and Ctrl and - change the size by noticeable steps",
+    "Display size in the settings enlarges the whole window of Teams, not only some of the text",
+    "Rows of the list grow with the letters and a wide chat keeps room at its sides"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "30. 12. 2026 17:18",
   "cs": {
    "new": [
