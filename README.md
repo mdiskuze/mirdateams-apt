@@ -17,7 +17,7 @@ It can be installed beside other Teams clients. To remove it: `sudo apt remove m
 
 ## What it adds
 
-Notification banners with a history, themes, quiet hours and quiet during meetings, settings in one window with help (F1), Czech and English, optional actions of AI over marked text.
+Notification banners with a history, themes, quiet hours and quiet during meetings, settings in one window with help (F1), Czech and English, optional actions of AI over marked text. A window for headsets and microphones which shows what is wrong and repairs it by a button, and a notification when the headset of a call disconnects. The window opens where it was closed (on GNOME with Wayland by a small Shell extension of the package, after the next login).
 
 ## What it connects to
 
