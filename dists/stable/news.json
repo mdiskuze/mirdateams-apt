@@ -1,6 +1,28 @@
 [
  {
   "version": "2.38.0",
+  "date": "1. 1. 2027 17:00",
+  "cs": {
+   "new": [
+    "Claude najde chat podle názvu (skupinu, schůzku, kanál, člověka) a umí do něj připravit zprávu"
+   ],
+   "fixed": [
+    "Žádost o přístup k Teams ukazuje, který program se ptá a v jaké složce, a povolení na hodinu platí jen pro něj",
+    "Po otevření chatu z odkazu nebo od Claude se na něj posune i seznam chatů"
+   ]
+  },
+  "en": {
+   "new": [
+    "Claude finds a chat by its name (a group, a meeting, a channel, a person) and can prepare a message in it"
+   ],
+   "fixed": [
+    "The question for access to Teams names the asking program and its folder, and an hour of access holds only for it",
+    "After a chat is opened by a link or by Claude the list of chats scrolls to it"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "31. 12. 2026 11:22",
   "cs": {
    "new": [
