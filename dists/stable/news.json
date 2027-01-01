@@ -1,6 +1,40 @@
 [
  {
   "version": "2.38.0",
+  "date": "1. 1. 2027 18:43",
+  "cs": {
+   "new": [
+    "Nová instalace po prvním přihlášení sama projde aplikací",
+    "Okna Outlooku otevřená z Outlooku v aplikaci zůstávají v aplikaci"
+   ],
+   "fixed": [
+    "Okno s povolením k názvům chatů vyskočí, ať se o ně hlásí kdokoliv, a ptá se sama aplikace",
+    "Kanál z hledání se otevře svým odkazem, dřív Claude zůstal v jiném chatu",
+    "Tlačítko na nejnovější zprávu má barvy motivu a chyba velikosti písma už neshodí motiv",
+    "V seznamu týmů a kanálů se při větším písmu nepřekrývají řádky",
+    "Zpráva se zapíše jen do pole toho chatu, kterému patří, a jde připravit i do kanálu s vlákny",
+    "Soukromý kanál se v hledání jmenuje svým názvem, ne General",
+    "Opravená zranitelnost v knihovně, kterou používá MQTT, a varování u neúplného nastavení kamery"
+   ]
+  },
+  "en": {
+   "new": [
+    "A new installation walks you through the application after the first sign-in",
+    "Windows opened by Outlook in the application stay in the application"
+   ],
+   "fixed": [
+    "The question for the names of chats comes whoever asks for them, the application asks itself",
+    "A channel found by search opens by its own link, before Claude stayed in another chat",
+    "The button to the newest message takes the colours of the theme, and a fault of the text size no longer drops the theme",
+    "Rows of the list of teams and channels no longer overlap with larger letters",
+    "A message is written only into the box of the chat it is meant for, and can be prepared in a channel with threads too",
+    "A private channel is found by its own name, not as General",
+    "A fault fixed in a library used by MQTT, and a warning about an incomplete camera setting"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "1. 1. 2027 17:00",
   "cs": {
    "new": [
