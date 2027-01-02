@@ -1,6 +1,32 @@
 [
  {
   "version": "2.38.0",
+  "date": "2. 1. 2027 01:42",
+  "cs": {
+   "new": [
+    "Claude Code se po instalaci a aktualizaci připojí sám, jde to vypnout jedním vypínačem v Nastavení, na kartě AI",
+    "Správce počítače může přístup nástrojů AI zakázat souborem /etc/mirdateams/policy.json"
+   ],
+   "fixed": [
+    "V okně s povolením jde povolit až po chvilce, po zamítnutí se minutu nikdo neptá a vypnutí platí i pro otevřené okno",
+    "Hledání chatů a psaní zpráv se řídí vypínačem a zákazem správce, ať se o ně hlásí kdokoliv",
+    "Odpojení nechá na místě server stejného jména, který přidal někdo jiný, a ohlásí, když se nepovede"
+   ]
+  },
+  "en": {
+   "new": [
+    "Claude Code is connected by itself after an installation and an update, one switch in the settings, on the AI tab, turns it off",
+    "The administrator of the computer can forbid the access of AI tools with /etc/mirdateams/policy.json"
+   ],
+   "fixed": [
+    "In the window of consent the access can be allowed only after a moment, nothing is asked for a minute after a no, and switching off holds for an open window too",
+    "Search of chats and writing of messages obey the switch and the administrator, whoever asks for them",
+    "Disconnecting leaves a server of the same name which somebody else added, and says when it does not succeed"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "1. 1. 2027 18:43",
   "cs": {
    "new": [
