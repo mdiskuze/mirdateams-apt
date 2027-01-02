@@ -1,6 +1,28 @@
 [
  {
   "version": "2.38.0",
+  "date": "2. 1. 2027 12:04",
+  "cs": {
+   "fixed": [
+    "Kdo Claude Code dřív odpojil, zůstane odpojený i po aktualizaci",
+    "Nepovedené odpojení se neohlásí jako hotové a vypnutí bez Claude Code nehlásí chybu",
+    "Vlastní nastavení D-Bus se po aktualizaci nezapíná zpátky",
+    "Čtečka obrazovky pojmenuje všechna pole v oknech aplikace",
+    "Soubor se stavem nečinnosti od jiného uživatele počítače se nebere v úvahu"
+   ]
+  },
+  "en": {
+   "fixed": [
+    "Whoever disconnected Claude Code before stays disconnected after the update",
+    "A disconnection which failed is not told as done, and switching off without Claude Code reports no error",
+    "Your own D-Bus setting is not turned back on after an update",
+    "A screen reader names every field in the windows of the application",
+    "A file of the idle state made by another user of the computer is ignored"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "2. 1. 2027 02:36",
   "cs": {
    "better": [

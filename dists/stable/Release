@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 02 Jan 2027 02:14:57 +0000
+Date: Sat, 02 Jan 2027 11:13:00 +0000
 Label: MirdaTeams
 Origin: MirdaTeams
 Suite: stable
-Valid-Until: Thu, 01 Jul 2027 02:14:57 +0000
+Valid-Until: Thu, 01 Jul 2027 11:13:00 +0000
 MD5Sum:
- fc101bf873397fe6c5415ea488029891             3291 main/binary-amd64/Packages
- d7fa0c8cdaf64f87bca9fed86f54379e             1094 main/binary-amd64/Packages.gz
- 46cce61564ac03751593c4e34334a77b            18812 news.json
+ 3ea420ccd8b871313be26551083cd592             3291 main/binary-amd64/Packages
+ 52fb1199d801579186744c2fccaedb96             1093 main/binary-amd64/Packages.gz
+ acaf92f30ce71463270655e004acfcfb            19756 news.json
 SHA1:
- 7ca010fa33efcc783823660730c884046d162b89             3291 main/binary-amd64/Packages
- 429e0fc435ff5884b2b58286b2e80718d4ed8767             1094 main/binary-amd64/Packages.gz
- e2d571b1c246ec17512bc47b2acc29049ebd281c            18812 news.json
+ ba04258cfd8b5b6cf2c9e3851110626f47dc04e5             3291 main/binary-amd64/Packages
+ c311814af11082cb5fbf44e5f2166400556dd132             1093 main/binary-amd64/Packages.gz
+ 096a8250a707681f118344421fa51097e7db6f4a            19756 news.json
 SHA256:
- 933aafac4f4c1de3a5ffae6023374c7edd2087698fa5472c2da123c69e063037             3291 main/binary-amd64/Packages
- 13ccdbd959cf439c0c516dfa02aa62bc6538d1cc6a06e45e88fedf974aecad84             1094 main/binary-amd64/Packages.gz
- 5ccc27f7e5e5f2d39ab3065730df6b3f3aacd46c87288c31da6d934bea7c301c            18812 news.json
+ 173382020b72e04ec6ab81b325cfdd188c1c8e0563ec12bef44d293aa6cf8b2a             3291 main/binary-amd64/Packages
+ b009e36b4cee1a9c1279bfa72f12929743740bde28d903b41b42376ee080c1b2             1093 main/binary-amd64/Packages.gz
+ 7ade803944d126eef207c32d95adc2bd2726aa57046f994b873be024a377e8bf            19756 news.json
 SHA512:
- e5c4554945a29730dc4c4ff96122dbc5eeb2601b788390abfea15a1fc3ac761585f972dd9f81505387848cb8303af18f47da633926aa5d7ce4aed55efdd9c912             3291 main/binary-amd64/Packages
- 77063edc70056020fdfe91f8640f1e145cec7cf3194edd2c030b36197dfb320f460fe9d43e0657e92047fc6de968c76996dc57ac9b30729ceb610db5048428dc             1094 main/binary-amd64/Packages.gz
- 2b0f3dccec5dc82cb6181b94c2e3d64fa2024027d4f58293c497fad5891f8283337f9f617bb451d653eac422e5014e8e5a72bb2663b2a31e39399fb1b1460ea9            18812 news.json
+ f705907e4e874bc19a3d29f8df38b9dbc92ed1fecaf500d72e0863c57a4a01f0afc90fe34d0bd0598ed292da1e20f79f1795dcb02697b51e547e207498a07373             3291 main/binary-amd64/Packages
+ b7536b1c825cacd9673b7057299eca15b4cb17666e96ab347437c0ceea96c8f63989dcec036613c948de632b9a8faf2b995a67afcd241d84f928ca2566d6716c             1093 main/binary-amd64/Packages.gz
+ 30016977139231207b251f28c570adc31cea5e6d1a8b66c3d5c8d0ca76853505aa4b5fc11cece1ad850d8baa8e6789a75edefc3eba4b1c065acade71082119ac            19756 news.json
