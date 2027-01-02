@@ -1,6 +1,28 @@
 [
  {
   "version": "2.38.0",
+  "date": "2. 1. 2027 02:36",
+  "cs": {
+   "better": [
+    "Po aktualizaci odpovídá Claude Code hned novou verzí, i v rozhovoru, který už běží"
+   ],
+   "fixed": [
+    "Název složky v okně s povolením je vždy na jednom řádku, u příliš dlouhého se přístup nepovolí",
+    "Když se Claude Code nepodaří připojit, aplikace to ohlásí"
+   ]
+  },
+  "en": {
+   "better": [
+    "After an update Claude Code is answered by the new version at once, also in a conversation which already runs"
+   ],
+   "fixed": [
+    "The name of a folder in the window of consent stays on one line, with one too long to show nothing is allowed",
+    "A failed connection of Claude Code is told"
+   ]
+  }
+ },
+ {
+  "version": "2.38.0",
   "date": "2. 1. 2027 01:42",
   "cs": {
    "new": [
